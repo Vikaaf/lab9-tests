@@ -24,4 +24,4 @@ jobs:
 
     - name: Run tests with pytest
       run: |
-        pytest test_api.py -v
+        pytest test.py -v
